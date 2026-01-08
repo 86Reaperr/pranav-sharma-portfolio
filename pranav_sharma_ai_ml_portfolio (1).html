@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranav Sharma | AI & ML Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#0B1C2D;
+      --navy2:#071421;
+      --gold:#E6C97A;
+      --glass:rgba(255,255,255,0.08);
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:Poppins,sans-serif;
+      color:#fff;
+      background:radial-gradient(circle at top, #10283f, #050d15 70%);
+      overflow-x:hidden;
+    }
+    section{padding:90px 8%;position:relative}
+    h2{
+      font-family:Orbitron,sans-serif;
+      text-align:center;
+      font-size:2.6rem;
+      margin-bottom:50px;
+      background:linear-gradient(90deg,var(--gold),#fff);
+      -webkit-background-clip:text;
+      color:transparent;
+    }
+
+    /* HERO */
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg,#0B1C2D,#071421,#0B1C2D);
+      animation:bgMove 12s infinite alternate;
+      z-index:-1;
+    }
+    .hero h1{
+      font-family:Orbitron,sans-serif;
+      font-size:4rem;
+      animation:fadeUp 1.2s ease forwards;
+    }
+    .hero p{
+      margin-top:20px;
+      font-size:1.4rem;
+      color:var(--gold);
+      animation:fadeUp 1.6s ease forwards;
+    }
+    .scroll{
+      margin-top:60px;
+      width:26px;height:46px;
+      border:2px solid var(--gold);
+      border-radius:20px;
+      position:relative;
+      animation:fadeUp 2s ease forwards;
+    }
+    .scroll span{
+      position:absolute;
+      left:50%;top:8px;
+      width:6px;height:10px;
+      background:var(--gold);
+      border-radius:6px;
+      transform:translateX(-50%);
+      animation:scroll 1.5s infinite;
+    }
+
+    /* CARDS */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:35px}
+    .card{
+      background:var(--glass);
+      backdrop-filter:blur(18px);
+      border-radius:20px;
+      padding:28px;
+      border:1px solid rgba(255,255,255,0.12);
+      transition:.4s;
+      opacity:0;
+      transform:translateY(40px);
+    }
+    .card.show{opacity:1;transform:translateY(0)}
+    .card:hover{transform:translateY(-12px) scale(1.02);box-shadow:0 25px 50px rgba(0,0,0,.5)}
+    .card h3{color:var(--gold);margin-bottom:10px}
+
+    /* SKILLS */
+    .skills{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+    .skill{
+      padding:12px 22px;
+      border-radius:30px;
+      background:linear-gradient(135deg,rgba(230,201,122,.25),rgba(230,201,122,.05));
+      color:var(--gold);
+      border:1px solid rgba(230,201,122,.4);
+      transition:.3s;
+      opacity:0;transform:translateY(30px)
+    }
+    .skill.show{opacity:1;transform:translateY(0)}
+    .skill:hover{box-shadow:0 0 20px rgba(230,201,122,.6)}
+
+    /* CONTACT */
+    .contact{text-align:center;line-height:2}
+    .contact a{color:var(--gold);text-decoration:none}
+
+    footer{
+      background:#02070c;
+      padding:25px;
+      text-align:center;
+      font-size:.9rem;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+    @keyframes scroll{0%{opacity:0;top:8px}50%{opacity:1}100%{opacity:0;top:20px}}
+    @keyframes bgMove{0%{filter:hue-rotate(0deg)}100%{filter:hue-rotate(20deg)}}
+
+    @media(max-width:768px){
+      .hero h1{font-size:2.8rem}
+      section{padding:80px 6%}
+    }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <div>
+    <h1>Hi, I'm Pranav Sharma</h1>
+    <p>AI & Machine Learning Student | Aspiring ML Engineer</p>
+    <div class="scroll"><span></span></div>
+  </div>
+</section>
+
+<section>
+  <h2>About Me</h2>
+  <p style="max-width:900px;margin:auto;text-align:center;opacity:.9">
+    A motivated and driven individual, focused on investing time and effort to reach my objectives and succeed in the engineering field through constant growth.
+  </p>
+</section>
+
+<section><h2>Education</h2><div class="grid">
+<div class="card"><h3>B.Tech CSE (AI & ML)</h3><p>Manav Rachna University, Faridabad<br>2022–2026 | 65%</p></div>
+<div class="card"><h3>Senior Secondary (12th)</h3><p>Adarsh Jain Dharmic Shiksha Sadan<br>2022 | 64.2%</p></div>
+<div class="card"><h3>Secondary (10th)</h3><p>Sri Krishna Public School<br>2019 | 58.2%</p></div>
+</div></section>
+
+<section><h2>Internships</h2><div class="grid">
+<div class="card"><h3>Xebia – AI & ML</h3><p>2 Jun – 11 Jul 2025<br>Built a placement assistant bot suggesting accurate jobs with direct application links.</p></div>
+<div class="card"><h3>CodSoft – Artificial Intelligence</h3><p>1 Jun – 10 Jul 2024<br>Developed a chatbot, face detection & recognition system, and movie recommendation system.</p></div>
+</div></section>
+
+<section><h2>Projects</h2><div class="grid">
+<div class="card">Placement Assistant Bot (2025)</div>
+<div class="card">MRU Placement Bot (2025)</div>
+<div class="card">Anemia Detection using Machine Learning (2024)</div>
+<div class="card">Fake News Detection (2023)</div>
+<div class="card">Arduino Line Follower Car (2023)</div>
+</div></section>
+
+<section><h2>Skills</h2><div class="skills">
+<div class="skill">C++</div><div class="skill">Machine Learning</div><div class="skill">Artificial Intelligence</div><div class="skill">SQL</div>
+</div></section>
+
+<section><h2>Training & Certifications</h2><div class="grid">
+<div class="card">Coding Ninjas C++ Course</div>
+<div class="card">MongoDB Certification</div>
+<div class="card">RapidMiner Basics Certification</div>
+<div class="card">Salesforce Trailblazer</div>
+<div class="card">PFFROSA</div>
+</div></section>
+
+<section><h2>Achievements</h2><div class="grid">
+<div class="card">NPTEL Industry 4.0 & IIoT – 78%</div>
+<div class="card">NPTEL Joy of Computing Using Python – 67%</div>
+<div class="card">NPTEL Design, Technology & Innovation – 71%</div>
+</div></section>
+
+<section><h2>Activities</h2><div class="grid">
+<div class="card">Represented MRU at international PFFROSA event</div>
+<div class="card">Participated in technical workshops, cultural events, and tech showcases</div>
+</div></section>
+
+<section class="contact"><h2>Contact</h2>
+<p>Email: psharma200386@gmail.com</p>
+<p>Phone: +91-8368427043</p>
+<p>Location: New Delhi, Najafgarh</p>
+<p><a href="https://www.linkedin.com/in/pranav-sharma-15bb53249" target="_blank">LinkedIn</a></p>
+<p><a href="https://github.com/86Reaperr" target="_blank">GitHub</a></p>
+</section>
+
+<footer>© Pranav Sharma | AI & ML Portfolio</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})},{threshold:.15});
+document.querySelectorAll('.card,.skill').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
